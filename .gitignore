@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+data/
+exports/
+.pytest_cache/
+/Отчеты/
+order-*.html
+*.sqlite3*
+*.log*
+.env
+.env.*
